@@ -1,0 +1,107 @@
+/* Fonts and Colors */
+body {
+	background-color: rgb(234, 239, 239);
+	color: rgb(30, 30, 30);
+	font-family: 'Lora', serif;
+	font-size: 19px;
+}
+
+h1, h2 {
+	font-family: "Ubuntu", sans-serif;
+    font-weight: bolder;
+}
+
+h1 {
+    color: #128887;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 150;
+    letter-spacing: 5px;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: lightcoral;
+}
+
+a {
+	text-decoration:none ;
+	font-size: 20px;
+	color: darkcyan;
+}
+ 
+a:hover {
+	color: darkcyan;
+}
+
+div {
+    background: #ffffff;
+    border: 2px #7e4d4d;
+    margin: 14px;
+    box-shadow: 1px 11px 10px #626781;
+    border-radius: 10px;
+}
+
+/* Cutsom design of the classes */
+
+ .container {
+    width: 700px;
+    margin: 30px auto;
+ }
+
+ /*Mobile Phone*/
+
+ @media (max-width: 500px) {
+    .container {
+        width: 400px;
+    }
+ }
+
+ /* Tablet */
+ @media (max-width: 720px) {
+    .container {
+        width: 500px;
+    }
+ }
+
+
+ /* Back to cutsom boxes design */
+
+ .box-design {
+    background-color: white;
+    padding: 30px;
+    border-radius: 4px;
+    text-align: center;
+ }
+
+ .img-circle {
+    border-radius: 40px;
+    width: 110px;
+ }
+
+ .btn-blue {
+    background-color: lightcoral;
+    color: lightcyan;
+    padding: 15px 20px;
+    border-radius: 50px;
+ }
+
+.btn-blue:hover {
+    border-radius: 10px;
+    transform: scale(1,3);
+       transition: 1s;
+}
+
+.list-inline {
+    list-style-image: url('sqpurple.gif');
+    list-style: none;
+}
+
+.list-inline:hover {
+   color: black;
+}
+
+#introduction p {
+    margin-bottom: 40px;
+}
